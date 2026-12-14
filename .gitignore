@@ -1,0 +1,17 @@
+node_modules/
+.env*
+!.env.example
+.jamuna-dot/
+auth/
+auth-v*/
+*creds*.json
+*.key
+*.pem
+*.db*
+*.sqlite*
+*.log
+*.zip
+*.tgz
+PAUSE
+coverage/
+.DS_Store

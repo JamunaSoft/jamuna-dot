@@ -1,0 +1,24 @@
+[Unit]
+Description=Jamuna Personal AI Assistant (Dot)
+After=network-online.target
+[Service]
+User=jamuna-wa
+Environment=DOT_MODE=preview
+EnvironmentFile=-/etc/jamuna-dot.env
+Group=jamuna-wa
+WorkingDirectory=/opt/jamuna-wa
+ExecStart=/usr/bin/node main.mjs
+Restart=on-failure
+RestartSec=15
+StateDirectory=jamuna-wa
+StateDirectoryMode=0700
+UMask=0077
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+LimitCORE=0
+StandardOutput=null
+StandardError=null
+[Install]
+WantedBy=multi-user.target

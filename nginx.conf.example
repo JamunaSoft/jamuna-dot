@@ -1,0 +1,8 @@
+# Add only within the existing HTTPS server for dot.example.com
+location ^~ /personal/ {
+    access_log off;
+    proxy_cache off;
+    proxy_pass http://127.0.0.1:38751/;
+    proxy_set_header Authorization $http_authorization;
+    proxy_set_header Host $host;
+}

@@ -1,0 +1,24 @@
+{
+  "name": "jamuna-personal-dot",
+  "version": "1.2.1",
+  "description": "Self-hosted inbound WhatsApp reply assistant",
+  "scripts": {
+    "test": "node --test",
+    "start": "node main.mjs",
+    "pair": "node main.mjs --pair"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "baileys": "7.2.1",
+    "pino": "9.14.0",
+    "qrcode": "1.5.4",
+    "qrcode-terminal": "0.12.0"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true
+}
